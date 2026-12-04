@@ -1,6 +1,6 @@
 {
   "name": "beamup-cli",
-  "version": "1.3.2-lineaje-01",
+  "version": "1.3.2-lineaje-02",
   "bin": {
     "beamup": "./bin/index.js"
   },
